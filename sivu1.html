@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style_sivu1.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <title>Document</title>
+</head>
+<body>
+    <div class="wrapper">
+        <div class="hidden blurEffect"></div>
+            <div class="hidden blur_window">
+                <div class="blur_window_text">
+                    <div class="blur_card_name">
+                        <p class="blur_card_name_text">Назва картки</p>
+                        <input type="text" class="blur_card_name_input" placeholder="Назва картки">
+                    </div>
+                    <div class="blur_card_words">
+                        <p class="blur_card_word1_text">Початкове слово</p>
+                        <input type="text" class="blur_card_word1_input" placeholder="Початкове слово">
+                        <p class="blur_card_word2_text">Перекладене слово</p>
+                        <input type="text" class="blur_card_word2_input" placeholder="Перекладене слово">
+                        <button class="blur_card_word_button">Добавити слова</button>
+                    </div>
+                    <div class="blur_window_buttons">
+                        <button class="button_blur_cancel">Скасувати</button>
+                        <button class="button_blur_create">Створити</button>
+                    </div>
+                </div>
+                <img src="Näyttökuva 2026-10-19 132020.png" class="blur_foto">
+            </div>
+        <div class="nav">
+                <select name="Language_name" id="language_choose">
+                    <option value="lan3" class="language_option">🇺🇦</option>
+                    <option value="lan1" class="language_option">🇬🇧</option>
+                    <option value="lan2" class="language_option">🇫🇮</option>
+                </select>
+                <div class="nav_text_p">
+                    <p class="nav_text"><a href="Sivu1.html">Language training</a></p> <!--Добавити можливіть змінити мову в проекті-->
+                </div>
+                <div class="nav_choose_option">
+                    <div class="item choose_option"><i class="fa-regular fa-bookmark"></i>Create a folder</div>
+                </div>
+        </div>
+        <div class="content">
+            <div class="content_cards">
+                <div class="box box_create">
+                    <i class="fa-solid fa-plus"></i>
+                </div>
+                <!--Тут появляються картки зі словами-->
+            </div>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="js/script.js"></script>
+    <script src="js/script1.js"></script>
+</body>
+</html>
