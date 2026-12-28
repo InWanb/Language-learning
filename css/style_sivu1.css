@@ -1,0 +1,222 @@
+body {
+    background: rgba(157, 160, 224, 0.167);
+}
+.wrapper{
+    width: 100%;
+    height: auto;
+}
+.nav {
+    width: 100%;
+    height: auto;
+}
+.nav .nav_text_p {
+    width: 100%;
+    text-align: center;
+    font-size: 40px;
+    font-family: cursive;
+}
+.nav .nav_choose_option{
+    box-sizing: border-box;
+    background: #ffffff93;
+    padding: 8px;
+    font-size: 15px;
+    text-align: center;
+    border-radius: 50px;
+    border: 2px solid #b2b4b993;
+    display: flex;
+}
+.item {
+    width: 100%;
+}
+.item i{
+    margin-right: 5px;
+}
+select{
+    outline: 0;
+}
+.language_choose{
+    position: absolute;
+    top: 0;
+}
+.content {
+    width: 100%;
+    position: relative;
+    height: 88vh;
+}
+.content_cards{
+    width: 96.5vw;
+    height: auto;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 50px;
+    padding: 50px;
+    box-sizing: border-box;
+    z-index: 1;
+}
+.box {
+    border-radius: 9%;
+    width: 200px;
+    height: 200px;
+    background: #ffffff93;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-shrink: 0;
+    box-shadow: 0px 0px 6px gray;
+}
+.box_create i {
+    font-size: 60px;
+    transition: 0.6s;
+    cursor: pointer;
+}
+.box_create i:hover {
+    transform: scale(1.2);
+    background: linear-gradient(90deg,#ff0059,#7813cf);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+a {
+    text-decoration:none;
+}
+.blurEffect {
+    width: 100%;
+    height: 100%;
+    position: fixed;
+    left: 0;
+    top: 0;
+    background: rgba(128, 128, 128, 0.449);
+    z-index: 2;
+}
+.blur_window{
+    width: 710px;
+    height: 470px;
+    background: rgba(67, 64, 115, 0.961);
+    border-radius: 10px;
+    box-shadow: 0 0 7px rgb(0, 1, 71);
+    position: fixed;
+    display: flex;
+    border: 3px solid rgba(92, 88, 158, 0.961);;
+    overflow: hidden;
+    left: 27%;
+    top: 10%;
+    z-index: 3;
+}
+.blur_window_text {
+    width: 360px;
+    height: 91%;
+    margin: 0;
+    border-right: 1px solid rgba(1, 1, 68, 0.192);
+}
+.blur_card_name{
+    width: 100%;
+    height: 95px;
+    position: relative;
+    top: 0;
+    font-size: 20px;
+}
+.blur_card_name_text{
+    position: relative;
+    left: 37%;
+}
+.blur_card_name_input{
+    width: 345px;
+    height: 20px;
+    padding: 5px;
+}
+.blur_card_words {
+    width: 100%;
+    height: 285px;
+}
+.blur_card_words p{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+.blur_card_words input{
+    position: relative;
+    left: 0;
+    width: 345px;
+    height: 20px;
+    padding: 2px;
+}
+.hidden {
+    display: none;
+}
+/*.blur_window_buttons .button_blur_cancel{
+    
+}*/
+
+/* друга сторінка */
+
+.slider-container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    row-gap: 30px;
+    height: 100%;
+    width: auto;
+}
+.top{
+    position: relative;
+}
+.arrow{
+    width: 120px;
+    height: 120px;
+}
+.frame{
+    overflow: hidden;
+    align-items: center;
+    justify-content: center;
+    width: 900px;
+    height: 600px;
+    border-radius: 10px;
+    background: purple;
+}
+.slider{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    transition: 1s ease-in-out;
+}
+.slider-text{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+}
+.arrow-right{
+    right: 0;
+    top: 40%;
+    background-color: transparent;
+    position: absolute;
+    transform: rotate(180deg);
+    z-index: 3;
+}
+.arrow-left{
+    left: 0;
+    top: 40%;
+    background-color: transparent;
+    position: absolute;
+    z-index: 3;
+}
+.pagination-circle{
+    width: 20px;
+    height: 20px;
+    border: 2px solid rgb(0, 26, 255);
+    border-radius: 50%;
+}
+.activeSlider{
+    background-color:rgb(33, 29, 131);
+}
+.bottom{
+    display: flex;
+    column-gap: 25px;
+    position: absolute;
+    bottom: 50px;
+}
