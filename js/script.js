@@ -16,28 +16,13 @@ let blur_card_name_input = document.querySelector(".blur_card_name_input")
 let card_name_input = blur_card_name_input.value
 
 blurEffect.classList.add("hidden")
-
-async function createCard() {
-    const { data, error } = await SUPABASE
-        .from("cards")
-        .insert([
-            { name: `${card_name_input}`}
-        ]) // create
-        .select(); // read .update - update .delete() - delete
-
-    if (error) {
-        console.log("Error:", error);
-    } else {
-        console.log("Created:", data);
-    }
-}
-
 btn_blur_create.addEventListener("click", () => {
     createCard()
-    let createCard = `
-    <div class="box">
-        <p class="">${}</p>
-    </div>`
+})
+
+btn_blur_cancel.addEventListener("click", () => {
+    blurEffect.classList.add("hidden")
+    blur_window.classList.add("hidden")
 })
 
 box_creater.addEventListener("click", () => {
@@ -49,11 +34,11 @@ blurEffect.addEventListener("click", () => {
     blur_window.classList.add("hidden")
 })
 
-/*async function createCard() {
+async function createCard() {
     const { data, error } = await SUPABASE
         .from("cards")
         .insert([
-            { name: "Тут буде зберігатися назва картки" }
+            { name: card_name_input }
         ]) // create
         .select(); // read .update - update .delete() - delete
 
@@ -64,4 +49,4 @@ blurEffect.addEventListener("click", () => {
     }
 }
 
-createCard();*/
+createCard();

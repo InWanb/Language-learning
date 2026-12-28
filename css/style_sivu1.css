@@ -94,11 +94,12 @@ a {
     background: rgba(67, 64, 115, 0.961);
     border-radius: 10px;
     box-shadow: 0 0 7px rgb(0, 1, 71);
-    position: relative;
+    position: fixed;
     display: flex;
     border: 3px solid rgba(92, 88, 158, 0.961);;
     overflow: hidden;
-    left: 22%;
+    left: 27%;
+    top: 10%;
     z-index: 3;
 }
 .blur_window_text {
@@ -146,3 +147,76 @@ a {
 /*.blur_window_buttons .button_blur_cancel{
     
 }*/
+
+/* друга сторінка */
+
+.slider-container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    row-gap: 30px;
+    height: 100%;
+    width: auto;
+}
+.top{
+    position: relative;
+}
+.arrow{
+    width: 120px;
+    height: 120px;
+}
+.frame{
+    overflow: hidden;
+    align-items: center;
+    justify-content: center;
+    width: 900px;
+    height: 600px;
+    border-radius: 10px;
+    background: purple;
+}
+.slider{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    transition: 1s ease-in-out;
+}
+.slider-text{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+}
+.arrow-right{
+    right: 0;
+    top: 40%;
+    background-color: transparent;
+    position: absolute;
+    transform: rotate(180deg);
+    z-index: 3;
+}
+.arrow-left{
+    left: 0;
+    top: 40%;
+    background-color: transparent;
+    position: absolute;
+    z-index: 3;
+}
+.pagination-circle{
+    width: 20px;
+    height: 20px;
+    border: 2px solid rgb(0, 26, 255);
+    border-radius: 50%;
+}
+.activeSlider{
+    background-color:rgb(33, 29, 131);
+}
+.bottom{
+    display: flex;
+    column-gap: 25px;
+    position: absolute;
+    bottom: 50px;
+}
